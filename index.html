@@ -1,286 +1,1442 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ad Vera Advertising | Video Editing Portfolio</title>
 
-  <!-- Main CSS file -->
-  <link rel="stylesheet" href="style.css" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>Ad Vera Advertising | Creative Video Editing & Digital Advertising</title>
+
+  <meta
+    name="description"
+    content="Ad Vera Advertising by Rasanga Madhushan provides creative advertising videos, Facebook marketing, podcast video editing, business card design and professional social media content."
+  />
+
+  <meta name="theme-color" content="#080914" />
+
+  <!-- Favicon -->
+  <link
+    rel="icon"
+    type="image/png"
+    href="assets/logo.png"
+  />
+
+  <!-- Main CSS -->
+  <link
+    rel="stylesheet"
+    href="style.css"
+  />
 
   <!-- Google Font -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+  />
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+
 </head>
+
+
 <body>
-  <!-- ================= Navbar ================= -->
-  <header class="header" id="header">
+
+  <!-- ==================================================
+       GLOBAL EFFECTS
+  ================================================== -->
+
+  <div
+    class="scroll-progress"
+    id="scrollProgress"
+  ></div>
+
+  <div
+    class="cursor-glow"
+    id="cursorGlow"
+    aria-hidden="true"
+  ></div>
+
+
+  <!-- ==================================================
+       NAVBAR
+  ================================================== -->
+
+  <header
+    class="header"
+    id="header"
+  >
+
     <nav class="navbar container">
-      <a href="#home" class="logo">
-        <span>Ad Vera</span> Advertising
+
+      <!-- Logo -->
+
+      <a
+        href="#home"
+        class="logo"
+        aria-label="Ad Vera Advertising Home"
+      >
+
+        <span class="logo-badge">
+
+          <img
+            src="assets/logo.png"
+            alt="Ad Vera Advertising Logo"
+            class="logo-img"
+          />
+
+        </span>
+
+        <span class="logo-name">
+
+          <strong>Ad Vera</strong>
+
+          <span>
+            Advertising
+          </span>
+
+        </span>
+
       </a>
 
-      <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+
+      <!-- Mobile Button -->
+
+      <button
+        class="menu-btn"
+        id="menuBtn"
+        type="button"
+        aria-label="Open Menu"
+        aria-controls="navLinks"
+        aria-expanded="false"
+      >
+
         <span></span>
+
         <span></span>
+
         <span></span>
+
       </button>
 
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
-        <li><a href="#contact">Contact</a></li>
+
+      <!-- Navigation -->
+
+      <ul
+        class="nav-links"
+        id="navLinks"
+      >
+
+        <li>
+          <a
+            href="#home"
+            class="active"
+          >
+            Home
+          </a>
+        </li>
+
+        <li>
+          <a href="#about">
+            About
+          </a>
+        </li>
+
+        <li>
+          <a href="#services">
+            Services
+          </a>
+        </li>
+
+        <li>
+          <a href="#portfolio">
+            Portfolio
+          </a>
+        </li>
+
+        <li>
+          <a href="#contact">
+            Contact
+          </a>
+        </li>
+
       </ul>
+
     </nav>
+
   </header>
 
-  <!-- ================= Hero Section ================= -->
-  <section class="hero section" id="home">
+
+
+  <!-- ==================================================
+       HERO SECTION
+  ================================================== -->
+
+  <section
+    class="hero section"
+    id="home"
+  >
+
     <div class="hero-bg"></div>
 
+    <div class="hero-orb orb-one"></div>
+
+    <div class="hero-orb orb-two"></div>
+
+    <div class="hero-orb orb-three"></div>
+
+    <div class="hero-orb orb-four"></div>
+
+
     <div class="container hero-content">
+
+
+      <!-- Hero Text -->
+
       <div class="hero-text reveal">
-        <p class="eyebrow">Video Editing • Advertising • Digital Design</p>
-        <h1>Ad Vera Advertising</h1>
-        <h2>Creative Video Editing & Digital Advertising Solutions</h2>
-        <p class="hero-description">
-          We help businesses grow with creative advertising videos, social media content,
-          and professional digital designs.
+
+        <div class="promo-chip">
+
+          <span class="pulse-dot"></span>
+
+          Creative Digital Advertising Studio
+
+        </div>
+
+
+        <p class="eyebrow">
+
+          Video Editing • Advertising • Digital Design
+
         </p>
+
+
+        <h1>
+
+          Ad Vera
+
+          <span class="hero-brand-word">
+            Advertising
+          </span>
+
+        </h1>
+
+
+        <div class="hero-dynamic-line">
+
+          We Create
+
+          <span
+            id="rotatingText"
+            class="rotating-text"
+          >
+            Advertising Videos
+          </span>
+
+        </div>
+
+
+        <p class="hero-description">
+
+          We help businesses stand out with attention-grabbing
+          advertising videos, social media content, podcast edits
+          and professional digital designs created to strengthen
+          your brand and capture attention online.
+
+        </p>
+
+
+        <!-- Hero Buttons -->
 
         <div class="hero-buttons">
-          <a href="#portfolio" class="btn btn-primary">View Portfolio</a>
-          <a href="https://wa.me/94771747502" target="_blank" class="btn btn-outline">
-            Contact on WhatsApp
+
+          <a
+            href="#portfolio"
+            class="btn btn-primary"
+          >
+
+            <span>
+              Explore Our Work
+            </span>
+
+            <span class="btn-arrow">
+              ↗
+            </span>
+
           </a>
+
+
+          <a
+            href="https://wa.me/94771747502"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline"
+          >
+
+            <span>
+              Start on WhatsApp
+            </span>
+
+          </a>
+
         </div>
+
+
+        <!-- Service Tags -->
+
+        <div class="hero-tags">
+
+          <span>
+            🎬 Advertising Videos
+          </span>
+
+          <span>
+            📣 Facebook Marketing
+          </span>
+
+          <span>
+            🎙️ Podcast Editing
+          </span>
+
+          <span>
+            🎨 Digital Design
+          </span>
+
+        </div>
+
       </div>
 
-      <div class="hero-card reveal">
-        <div class="play-circle">▶</div>
-        <p>Professional Video Editing</p>
-        <h3>Advertisements, Reels, Podcasts & Brand Content</h3>
+
+
+      <!-- Hero Creative Card -->
+
+      <div
+        class="hero-card reveal spotlight-card"
+        id="heroCard"
+      >
+
+        <div class="hero-card-top">
+
+          <span class="hero-pill">
+            Creative Digital Studio
+          </span>
+
+          <span class="hero-stars">
+            ★★★★★
+          </span>
+
+        </div>
+
+
+        <div class="hero-card-main">
+
+          <div class="play-circle">
+            ▶
+          </div>
+
+
+          <p>
+            Professional Creative Content
+          </p>
+
+
+          <h3>
+
+            Advertisements,
+            Reels, Podcasts
+            & Brand Content
+
+          </h3>
+
+
+          <span class="hero-card-description">
+
+            Promotional visuals designed to make
+            modern businesses stand out online.
+
+          </span>
+
+        </div>
+
+
+        <div class="hero-mini-grid">
+
+          <div class="hero-mini-card">
+
+            <strong>
+              Creative
+            </strong>
+
+            <span>
+              Concepts
+            </span>
+
+          </div>
+
+
+          <div class="hero-mini-card">
+
+            <strong>
+              Modern
+            </strong>
+
+            <span>
+              Editing
+            </span>
+
+          </div>
+
+
+          <div class="hero-mini-card">
+
+            <strong>
+              Business
+            </strong>
+
+            <span>
+              Focused
+            </span>
+
+          </div>
+
+        </div>
+
       </div>
+
     </div>
+
+
+
+    <!-- Hero Promotional Strip -->
+
+    <div class="promo-marquee">
+
+      <div class="promo-track">
+
+        <span>ADVERTISING VIDEOS</span>
+        <span>✦</span>
+
+        <span>SOCIAL MEDIA CONTENT</span>
+        <span>✦</span>
+
+        <span>PODCAST EDITING</span>
+        <span>✦</span>
+
+        <span>FACEBOOK MARKETING</span>
+        <span>✦</span>
+
+        <span>GRAPHIC DESIGN</span>
+        <span>✦</span>
+
+        <span>ADVERTISING VIDEOS</span>
+        <span>✦</span>
+
+        <span>SOCIAL MEDIA CONTENT</span>
+        <span>✦</span>
+
+        <span>PODCAST EDITING</span>
+        <span>✦</span>
+
+        <span>FACEBOOK MARKETING</span>
+        <span>✦</span>
+
+        <span>GRAPHIC DESIGN</span>
+        <span>✦</span>
+
+      </div>
+
+    </div>
+
   </section>
 
-  <!-- ================= About Section ================= -->
-  <section class="section about" id="about">
+
+
+  <!-- ==================================================
+       ABOUT
+  ================================================== -->
+
+  <section
+    class="section about"
+    id="about"
+  >
+
     <div class="container two-column">
+
+
       <div class="section-heading reveal">
-        <p class="eyebrow">About</p>
-        <h2>About Ad Vera Advertising</h2>
+
+        <p class="eyebrow">
+          About Us
+        </p>
+
+        <h2>
+
+          Creative Advertising
+          With a Modern Edge
+
+        </h2>
+
+        <div class="heading-line"></div>
+
       </div>
 
-      <div class="about-text reveal">
+
+      <div
+        class="about-text reveal spotlight-card"
+      >
+
         <p>
-          Ad Vera Advertising is a creative video editing and digital advertising service
-          by <strong>Rasanga Madhushan</strong>, based in Sri Lanka.
+
+          <strong>
+            Ad Vera Advertising
+          </strong>
+
+          is a creative video editing and digital advertising
+          service by
+
+          <strong>
+            Rasanga Madhushan
+          </strong>,
+
+          based in Sri Lanka.
+
         </p>
+
+
         <p>
-          We create professional advertising videos, podcast edits, Facebook marketing
-          creatives, social media post designs, and brand promotional content for businesses
-          that want to stand out online.
+
+          We create professional advertising videos,
+          podcast edits, Facebook marketing creatives,
+          social media post designs, business card designs,
+          and promotional visual content for businesses
+          that want to build a stronger online presence.
+
         </p>
+
+
+        <div class="about-tags">
+
+          <span>
+            Creative
+          </span>
+
+          <span>
+            Professional
+          </span>
+
+          <span>
+            Promotional
+          </span>
+
+          <span>
+            Social Media Ready
+          </span>
+
+        </div>
+
       </div>
+
     </div>
+
   </section>
 
-  <!-- ================= Services Section ================= -->
-  <section class="section services" id="services">
+
+
+  <!-- ==================================================
+       SERVICES
+  ================================================== -->
+
+  <section
+    class="section services"
+    id="services"
+  >
+
     <div class="container">
+
       <div class="section-heading center reveal">
-        <p class="eyebrow">Services</p>
-        <h2>What We Offer</h2>
-        <p>Creative digital services for businesses, brands, and content creators.</p>
+
+        <p class="eyebrow">
+          Services
+        </p>
+
+        <h2>
+
+          Creative Services
+          Built to Promote Your Brand
+
+        </h2>
+
+        <p>
+
+          Professional digital content for businesses,
+          brands and creators who want to communicate
+          clearly and stand out online.
+
+        </p>
+
       </div>
+
 
       <div class="service-grid">
-        <article class="service-card reveal">
-          <div class="icon">🎬</div>
-          <h3>Advertising Video Design</h3>
-          <p>Eye-catching advertising videos designed to promote your product or service.</p>
+
+
+        <!-- Service 1 -->
+
+        <article
+          class="service-card reveal spotlight-card"
+        >
+
+          <div class="service-number">
+            01
+          </div>
+
+          <div class="service-icon">
+            🎬
+          </div>
+
+          <h3>
+            Advertising Video Design
+          </h3>
+
+          <p>
+
+            Eye-catching advertising videos designed
+            to present your product, service or business
+            in a professional and engaging way.
+
+          </p>
+
+          <div class="service-arrow">
+            ↗
+          </div>
+
         </article>
 
-        <article class="service-card reveal">
-          <div class="icon">📣</div>
-          <h3>Facebook Marketing</h3>
-          <p>Creative Facebook content and ad visuals to improve your online reach.</p>
+
+
+        <!-- Service 2 -->
+
+        <article
+          class="service-card reveal spotlight-card"
+        >
+
+          <div class="service-number">
+            02
+          </div>
+
+          <div class="service-icon">
+            📣
+          </div>
+
+          <h3>
+            Facebook Marketing
+          </h3>
+
+          <p>
+
+            Creative Facebook content and advertising
+            visuals designed to improve visibility and
+            strengthen your online brand presence.
+
+          </p>
+
+          <div class="service-arrow">
+            ↗
+          </div>
+
         </article>
 
-        <article class="service-card reveal">
-          <div class="icon">🎙️</div>
-          <h3>Podcast Video Editing</h3>
-          <p>Clean and engaging podcast edits with professional cuts and visuals.</p>
+
+
+        <!-- Service 3 -->
+
+        <article
+          class="service-card reveal spotlight-card"
+        >
+
+          <div class="service-number">
+            03
+          </div>
+
+          <div class="service-icon">
+            🎙️
+          </div>
+
+          <h3>
+            Podcast Video Editing
+          </h3>
+
+          <p>
+
+            Clean and engaging podcast edits with
+            professional cuts, smooth presentation
+            and attractive digital visuals.
+
+          </p>
+
+          <div class="service-arrow">
+            ↗
+          </div>
+
         </article>
 
-        <article class="service-card reveal">
-          <div class="icon">💼</div>
-          <h3>Business Card Design</h3>
-          <p>Modern business card designs that match your brand identity.</p>
+
+
+        <!-- Service 4 -->
+
+        <article
+          class="service-card reveal spotlight-card"
+        >
+
+          <div class="service-number">
+            04
+          </div>
+
+          <div class="service-icon">
+            💼
+          </div>
+
+          <h3>
+            Business Card Design
+          </h3>
+
+          <p>
+
+            Modern business card designs created
+            to match your brand identity and present
+            your business professionally.
+
+          </p>
+
+          <div class="service-arrow">
+            ↗
+          </div>
+
         </article>
 
-        <article class="service-card reveal">
-          <div class="icon">📱</div>
-          <h3>Social Media Post Design</h3>
-          <p>Professional social media post designs for Facebook, Instagram, and more.</p>
+
+
+        <!-- Service 5 -->
+
+        <article
+          class="service-card reveal spotlight-card"
+        >
+
+          <div class="service-number">
+            05
+          </div>
+
+          <div class="service-icon">
+            📱
+          </div>
+
+          <h3>
+            Social Media Post Design
+          </h3>
+
+          <p>
+
+            Professional promotional post designs
+            prepared for Facebook, Instagram and
+            other modern digital platforms.
+
+          </p>
+
+          <div class="service-arrow">
+            ↗
+          </div>
+
         </article>
+
       </div>
+
     </div>
+
   </section>
 
-  <!-- ================= Portfolio Section ================= -->
-  <section class="section portfolio" id="portfolio">
+
+
+  <!-- ==================================================
+       PORTFOLIO
+  ================================================== -->
+
+  <section
+    class="section portfolio"
+    id="portfolio"
+  >
+
     <div class="container">
+
       <div class="section-heading center reveal">
-        <p class="eyebrow">Portfolio</p>
-        <h2>Featured Video Projects</h2>
-        <p>
-          Replace these sample video files with your own edited advertisement videos inside the
-          <strong>videos</strong> folder.
+
+        <p class="eyebrow">
+          Portfolio
         </p>
+
+        <h2>
+          Featured Creative Projects
+        </h2>
+
+        <p>
+
+          Explore selected advertisement and promotional
+          videos created for business marketing,
+          social media and digital audiences.
+
+        </p>
+
       </div>
+
 
       <div class="portfolio-grid">
-        <article class="portfolio-card reveal">
-        <iframe
-            class="portfolio-video"
-            src="https://drive.google.com/file/d/16W_VnJlzCi_JO_E-PPokS9QJ13b1P_Ak/preview"
-            allow="autoplay"
-            allowfullscreen>
-        </iframe>
-          <div class="portfolio-info">
-            <h3>Business Advertisement Video</h3>
-            <p>A professional promotional video made for a business brand.</p>
+
+
+        <!-- Video 1 -->
+
+        <article
+          class="portfolio-card reveal spotlight-card"
+        >
+
+          <div class="portfolio-media">
+
+            <span class="portfolio-label">
+              Featured Project
+            </span>
+
+
+            <iframe
+              class="portfolio-video"
+              src="https://drive.google.com/file/d/16W_VnJlzCi_JO_E-PPokS9QJ13b1P_Ak/preview"
+              title="Business Advertisement Video"
+              allow="autoplay"
+              allowfullscreen
+            >
+            </iframe>
+
           </div>
+
+
+          <div class="portfolio-info">
+
+            <div class="portfolio-category">
+              Advertising
+            </div>
+
+            <h3>
+              Business Advertisement Video
+            </h3>
+
+            <p>
+
+              A professional promotional video created
+              to present a business brand with strong
+              visual impact.
+
+            </p>
+
+          </div>
+
         </article>
 
-        <article class="portfolio-card reveal">
-          <iframe
-            class="portfolio-video"
-            src="https://drive.google.com/file/d/10Vd2VmTbbT5ctYiqXw-h03-JlLx1AjMK/preview"
-            allow="autoplay"
-            allowfullscreen>
-        </iframe>
-        <div class="portfolio-info">
-            <h3>Business Advertisement Video</h3>
-            <p>A professional promotional video made for a business brand.</p>
+
+
+        <!-- Video 2 -->
+
+        <article
+          class="portfolio-card reveal spotlight-card"
+        >
+
+          <div class="portfolio-media">
+
+            <span class="portfolio-label">
+              Social Promotion
+            </span>
+
+
+            <iframe
+              class="portfolio-video"
+              src="https://drive.google.com/file/d/10Vd2VmTbbT5ctYiqXw-h03-JlLx1AjMK/preview"
+              title="Social Media Promo Video"
+              allow="autoplay"
+              allowfullscreen
+            >
+            </iframe>
+
           </div>
+
+
+          <div class="portfolio-info">
+
+            <div class="portfolio-category">
+              Social Media
+            </div>
+
+            <h3>
+              Social Media Promo Video
+            </h3>
+
+            <p>
+
+              Engaging promotional content edited
+              for social media audiences and modern
+              digital campaigns.
+
+            </p>
+
+          </div>
+
         </article>
 
-        <article class="portfolio-card reveal">
-          <iframe
-            class="portfolio-video"
-            src="https://drive.google.com/file/d/1HoByPbC3WZIuC79oactjwyYSdtkHPizm/preview"
-            allow="autoplay"
-            allowfullscreen>
-          </iframe>
-          <div class="portfolio-info">
-            <h3>Business Advertisement Video</h3>
-            <p>A professional promotional video made for a business brand.</p>
+
+
+        <!-- Video 3 -->
+
+        <article
+          class="portfolio-card reveal spotlight-card"
+        >
+
+          <div class="portfolio-media">
+
+            <span class="portfolio-label">
+              Video Editing
+            </span>
+
+
+            <iframe
+              class="portfolio-video"
+              src="https://drive.google.com/file/d/1HoByPbC3WZIuC79oactjwyYSdtkHPizm/preview"
+              title="Podcast Editing Project"
+              allow="autoplay"
+              allowfullscreen
+            >
+            </iframe>
+
           </div>
+
+
+          <div class="portfolio-info">
+
+            <div class="portfolio-category">
+              Editing
+            </div>
+
+            <h3>
+              Podcast Editing Project
+            </h3>
+
+            <p>
+
+              A polished video edit focused on clean cuts,
+              smooth presentation and professional
+              digital delivery.
+
+            </p>
+
+          </div>
+
         </article>
 
-        <article class="portfolio-card reveal">
-          <iframe
-            class="portfolio-video"
-            src="https://drive.google.com/file/d/1jPDBrzW848XkZnRPojoqCN-lBwWylGR3/preview"
-            allow="autoplay"
-            allowfullscreen>
-          </iframe>
-          <div class="portfolio-info">
-            <h3>Business Advertisement Video</h3>
-            <p>A professional promotional video made for a business brand.</p>
+
+
+        <!-- Video 4 -->
+
+        <article
+          class="portfolio-card reveal spotlight-card"
+        >
+
+          <div class="portfolio-media">
+
+            <span class="portfolio-label">
+              Ad Creative
+            </span>
+
+
+            <iframe
+              class="portfolio-video"
+              src="https://drive.google.com/file/d/1jPDBrzW848XkZnRPojoqCN-lBwWylGR3/preview"
+              title="Facebook Ad Creative"
+              allow="autoplay"
+              allowfullscreen
+            >
+            </iframe>
+
           </div>
+
+
+          <div class="portfolio-info">
+
+            <div class="portfolio-category">
+              Facebook Marketing
+            </div>
+
+            <h3>
+              Facebook Ad Creative
+            </h3>
+
+            <p>
+
+              Promotional video content prepared for
+              Facebook advertising and attention-focused
+              online marketing.
+
+            </p>
+
+          </div>
+
         </article>
+
       </div>
+
+
+
+      <!-- Full Portfolio CTA -->
 
       <div class="portfolio-note reveal">
-  <p>
-    My edited advertisement videos are available in my Google Drive portfolio
-    folder. Click the button below to view the full video collection.
-  </p>
 
-  <a
-    href="https://drive.google.com/drive/folders/1r6Hb0_6yXTGa0Wl5zY_FIcU10J382BUD?usp=sharing"
-    target="_blank"
-    class="watch-btn"
-  >
-    View Video Portfolio
-  </a>
-</div>
+        <div class="portfolio-note-icon">
+          ▶
+        </div>
+
+        <h3>
+          Want to See More Creative Work?
+        </h3>
+
+        <p>
+
+          Browse the full Ad Vera Advertising video portfolio
+          and explore additional advertisement video projects.
+
+        </p>
+
+
+        <a
+          href="https://drive.google.com/drive/folders/1r6Hb0_6yXTGa0Wl5zY_FIcU10J382BUD?usp=sharing"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="watch-btn"
+        >
+
+          View Full Video Portfolio
+
+          <span>
+            ↗
+          </span>
+
+        </a>
+
+      </div>
+
     </div>
+
   </section>
 
-  <!-- ================= Why Choose Us Section ================= -->
+
+
+  <!-- ==================================================
+       WHY CHOOSE US
+  ================================================== -->
+
   <section class="section choose">
+
     <div class="container">
+
       <div class="section-heading center reveal">
-        <p class="eyebrow">Why Choose Us</p>
-        <h2>Creative Work That Helps Your Brand Grow</h2>
+
+        <p class="eyebrow">
+          Why Choose Us
+        </p>
+
+        <h2>
+
+          Creative Work Designed
+          Around Your Brand
+
+        </h2>
+
       </div>
+
 
       <div class="choose-grid">
-        <div class="choose-item reveal">
-          <span>01</span>
-          <h3>Creative Editing Style</h3>
-          <p>Modern editing that matches your brand and target audience.</p>
+
+
+        <div
+          class="choose-item reveal spotlight-card"
+        >
+
+          <span class="choose-number">
+            01
+          </span>
+
+          <h3>
+            Creative Editing Style
+          </h3>
+
+          <p>
+
+            Modern editing that matches your
+            brand identity, message and audience.
+
+          </p>
+
         </div>
 
-        <div class="choose-item reveal">
-          <span>02</span>
-          <h3>Business-Focused Designs</h3>
-          <p>Content created with advertising and business goals in mind.</p>
+
+        <div
+          class="choose-item reveal spotlight-card"
+        >
+
+          <span class="choose-number">
+            02
+          </span>
+
+          <h3>
+            Business-Focused Designs
+          </h3>
+
+          <p>
+
+            Content created with advertising,
+            promotion and business goals in mind.
+
+          </p>
+
         </div>
 
-        <div class="choose-item reveal">
-          <span>03</span>
-          <h3>Social Media Friendly</h3>
-          <p>Videos and designs prepared for online platforms and engagement.</p>
+
+        <div
+          class="choose-item reveal spotlight-card"
+        >
+
+          <span class="choose-number">
+            03
+          </span>
+
+          <h3>
+            Social Media Friendly
+          </h3>
+
+          <p>
+
+            Videos and designs prepared for
+            modern online platforms and engagement.
+
+          </p>
+
         </div>
 
-        <div class="choose-item reveal">
-          <span>04</span>
-          <h3>Reliable Service</h3>
-          <p>Fast communication, clean output, and professional final delivery.</p>
+
+        <div
+          class="choose-item reveal spotlight-card"
+        >
+
+          <span class="choose-number">
+            04
+          </span>
+
+          <h3>
+            Reliable Service
+          </h3>
+
+          <p>
+
+            Fast communication, clean output
+            and professional final delivery.
+
+          </p>
+
         </div>
+
       </div>
+
     </div>
+
   </section>
 
-  <!-- ================= Contact Section ================= -->
-  <section class="section contact" id="contact">
-    <div class="container contact-box reveal">
-      <div>
-        <p class="eyebrow">Contact</p>
-        <h2>Let’s Create Something Professional</h2>
-        <p>
-          Contact Ad Vera Advertising for video editing, digital advertising,
-          and creative design services.
+
+
+  <!-- ==================================================
+       CONTACT
+  ================================================== -->
+
+  <section
+    class="section contact"
+    id="contact"
+  >
+
+    <div
+      class="container contact-box reveal"
+    >
+
+
+      <!-- Contact Intro -->
+
+      <div class="contact-intro">
+
+        <p class="eyebrow">
+          Contact
         </p>
+
+        <h2>
+
+          Ready to Make Your
+          Brand Stand Out?
+
+        </h2>
+
+        <p>
+
+          Contact Ad Vera Advertising for professional
+          video editing, digital advertising and
+          creative design services.
+
+        </p>
+
+
+        <div class="contact-highlight">
+
+          <span class="pulse-dot"></span>
+
+          Let’s discuss your next creative project.
+
+        </div>
+
       </div>
+
+
+
+      <!-- Contact Options -->
 
       <div class="contact-links">
-        <a href="https://wa.me/94771747502" target="_blank">WhatsApp: 077 1747502</a>
-        <a href="mailto:adveraadvertising272@gmail.com">adveraadvertising272@gmail.com</a>
-        <a href="https://www.facebook.com/share/17qzFrYUkQ/" target="_blank">Facebook Page</a>
-        <span>Location: Sri Lanka</span>
+
+
+        <a
+          href="https://wa.me/94771747502"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-card"
+        >
+
+          <div class="contact-icon">
+            💬
+          </div>
+
+          <div class="contact-card-text">
+
+            <strong>
+              WhatsApp
+            </strong>
+
+            <span>
+              077 1747502
+            </span>
+
+          </div>
+
+          <div class="contact-arrow">
+            ↗
+          </div>
+
+        </a>
+
+
+
+        <a
+          href="mailto:adveraadvertising272@gmail.com"
+          class="contact-card"
+        >
+
+          <div class="contact-icon">
+            ✉️
+          </div>
+
+          <div class="contact-card-text">
+
+            <strong>
+              Email
+            </strong>
+
+            <span>
+              adveraadvertising272@gmail.com
+            </span>
+
+          </div>
+
+          <div class="contact-arrow">
+            ↗
+          </div>
+
+        </a>
+
+
+
+        <a
+          href="https://www.facebook.com/share/17qzFrYUkQ/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-card"
+        >
+
+          <div class="contact-icon">
+            📘
+          </div>
+
+          <div class="contact-card-text">
+
+            <strong>
+              Facebook
+            </strong>
+
+            <span>
+              Ad Vera Advertising
+            </span>
+
+          </div>
+
+          <div class="contact-arrow">
+            ↗
+          </div>
+
+        </a>
+
+
+
+        <div class="contact-card static-card">
+
+          <div class="contact-icon">
+            📍
+          </div>
+
+          <div class="contact-card-text">
+
+            <strong>
+              Location
+            </strong>
+
+            <span>
+              Sri Lanka
+            </span>
+
+          </div>
+
+        </div>
+
       </div>
+
     </div>
+
   </section>
 
-  <!-- ================= Footer ================= -->
+
+
+  <!-- ==================================================
+       FOOTER
+  ================================================== -->
+
   <footer class="footer">
+
     <div class="container">
-      <p>© 2026 Ad Vera Advertising. All Rights Reserved.</p>
-      <p>Designed for creative video editing and digital advertising services.</p>
+
+      <div class="footer-brand">
+
+        <span class="footer-logo-wrap">
+
+          <img
+            src="assets/logo.png"
+            alt="Ad Vera Advertising Logo"
+            class="footer-logo"
+          />
+
+        </span>
+
+
+        <div>
+
+          <strong>
+            Ad Vera Advertising
+          </strong>
+
+          <span>
+            Creative Digital Advertising Studio
+          </span>
+
+        </div>
+
+      </div>
+
+
+      <div class="footer-line"></div>
+
+
+      <p>
+        © 2026 Ad Vera Advertising. All Rights Reserved.
+      </p>
+
+      <p class="footer-small">
+
+        Video Editing • Digital Advertising •
+        Social Media Content • Creative Design
+
+      </p>
+
     </div>
+
   </footer>
 
-  <!-- Main JS file -->
+
+
+  <!-- ==================================================
+       FLOATING WHATSAPP BUTTON
+  ================================================== -->
+
+  <a
+    href="https://wa.me/94771747502"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-whatsapp"
+    aria-label="Contact Ad Vera Advertising on WhatsApp"
+  >
+
+    <span class="whatsapp-icon">
+      ☎
+    </span>
+
+    <span class="whatsapp-text">
+      WhatsApp
+    </span>
+
+  </a>
+
+
+
+  <!-- ==================================================
+       BACK TO TOP
+  ================================================== -->
+
+  <button
+    class="back-top"
+    id="backTop"
+    aria-label="Back to top"
+  >
+    ↑
+  </button>
+
+
+
+  <!-- Main JavaScript -->
+
   <script src="script.js"></script>
+
 </body>
+
 </html>
