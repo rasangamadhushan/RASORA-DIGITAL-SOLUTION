@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="20848562-0d98-4915-8ab9-be27f75c5fdf" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.000000000904977" />
+      <entry key="S10" value="1.0000300828337851" />
+      <entry key="S30" value="1.0311008969820723" />
+      <entry key="S60" value="1.1763544640264951" />
+      <entry key="M2" value="1.419945787008865" />
+      <entry key="M5" value="1.706768672987263" />
+      <entry key="M10" value="1.840695350877631" />
+      <entry key="M15" value="1.8907566989562947" />
+      <entry key="M30" value="1.9437990776411551" />
+      <entry key="H1" value="1.9714932205842484" />
+      <entry key="H2" value="1.9856435565579722" />
+      <entry key="H4" value="1.9927958282335658" />
+      <entry key="D1" value="1.9987956845836485" />
+      <entry key="W1" value="1.999827866075755" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.23815949951098433" />
+      <entry key="MS500" value="0.7505395487571855" />
+      <entry key="S2" value="0.930772182867584" />
+      <entry key="S5" value="0.9717115358670743" />
+      <entry key="S10" value="0.9857840031862544" />
+      <entry key="S30" value="1.026199092837987" />
+      <entry key="S60" value="1.1735955593520262" />
+      <entry key="M2" value="1.4183095768758112" />
+      <entry key="M5" value="1.705993375473248" />
+      <entry key="M10" value="1.8402795021696743" />
+      <entry key="M15" value="1.8904724394067194" />
+      <entry key="M30" value="1.9436532251635652" />
+      <entry key="H1" value="1.971419322518416" />
+      <entry key="H2" value="1.9856063592483961" />
+      <entry key="H4" value="1.9927771668333254" />
+      <entry key="D1" value="1.9987925655776952" />
+      <entry key="W1" value="1.999827420287878" />
+    </decayedShown>
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "settings.editor.selected.configurable": "ml.llm.LLMThirdPartyAiProvidersConfigurable"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <servers />
+  </component>
+</project>
